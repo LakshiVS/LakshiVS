@@ -75,3 +75,4 @@ Two chest X-ray classifiers and a Flask web app where a user uploads an image an
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/lakshi-vs-4a1386304/)
+- Email: [lakshivs07@gmail.com](mailto:lakshivs07@gmail.com)
