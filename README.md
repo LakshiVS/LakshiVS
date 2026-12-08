@@ -1,5 +1,7 @@
 # Hi, I'm Lakshi
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=2F81F7&width=640&height=32&lines=MS+Computer+Science+%40+USC;LLM+agents+with+code-enforced+guardrails;GPU+simulation+on+HPC+clusters;Data+analysis+that+ends+in+a+clear+answer" alt="MS Computer Science at USC. LLM agents, GPU simulation on HPC clusters, and data analysis." />
+
 **MS Computer Science at the University of Southern California** · Los Angeles, CA<br>
 Undergrad at VIT Vellore
 
@@ -48,10 +50,27 @@ Two chest X-ray classifiers and a Flask web app where a user uploads an image an
 
 ## Skills
 
-- **Languages:** Python, Java, C#
-- **ML and data:** TensorFlow, Keras, scikit-learn, Hugging Face Transformers, Pandas, Matplotlib, Seaborn
-- **Systems:** Slurm, GPU/HPC clusters, LAMMPS, Git, pytest
-- **Apps and tools:** Flask, Streamlit, Unity, Power BI
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white&style=flat-square) ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white&style=flat-square)
+
+**ML and data**<br>
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white&style=flat-square) ![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white&style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white&style=flat-square) ![Hugging Face Transformers](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black&style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white&style=flat-square)
+
+**Systems**<br>
+![Slurm and HPC clusters](https://img.shields.io/badge/Slurm%20%2F%20HPC-2E7D32?style=flat-square) ![LAMMPS](https://img.shields.io/badge/LAMMPS-4B5563?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat-square) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white&style=flat-square)
+
+**Apps and tools**<br>
+![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white&style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat-square) ![Unity](https://img.shields.io/badge/Unity-222C37?logo=unity&logoColor=white&style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black&style=flat-square)
+
+## GitHub activity
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LakshiVS&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LakshiVS&theme=github" alt="GitHub stats: commits, pull requests, issues and contributions" height="170"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LakshiVS&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LakshiVS&theme=github" alt="Languages by share of commits" height="170"></picture>
+</p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=LakshiVS&theme=github-dark-blue&hide_border=true"><img src="https://streak-stats.demolab.com?user=LakshiVS&theme=default&hide_border=true" alt="Contribution streak: total contributions, current streak and longest streak" height="170"></picture>
+</p>
 
 ## Contact
 
