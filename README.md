@@ -1,11 +1,11 @@
 # Hi, I'm Lakshi
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=2F81F7&width=640&height=32&lines=MS+Computer+Science+%40+USC;LLM+agents+with+code-enforced+guardrails;GPU+simulation+on+HPC+clusters;Data+analysis+that+ends+in+a+clear+answer" alt="MS Computer Science at USC. LLM agents, GPU simulation on HPC clusters, and data analysis." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=2F81F7&width=640&height=32&lines=MS+Computer+Science+%40+USC;LLM+agents+with+code-enforced+guardrails;Data+analysis+that+ends+in+a+clear+answer" alt="MS Computer Science at USC. LLM agents and data analysis." />
 
 **MS Computer Science at the University of Southern California** · Los Angeles, CA<br>
 B.Tech in Information Technology, VIT Vellore
 
-I build machine-learning systems and the infrastructure that makes their results trustworthy: LLM agents with code-enforced guardrails, GPU simulation campaigns on HPC clusters, and data analysis that ends in a clear answer.
+I build machine-learning systems and make their results trustworthy: LLM agents with code-enforced guardrails, and data analysis that ends in a clear answer.
 
 ## Featured work
 
