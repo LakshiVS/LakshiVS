@@ -3,7 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=2F81F7&width=640&height=32&lines=MS+Computer+Science+%40+USC;LLM+agents+with+code-enforced+guardrails;GPU+simulation+on+HPC+clusters;Data+analysis+that+ends+in+a+clear+answer" alt="MS Computer Science at USC. LLM agents, GPU simulation on HPC clusters, and data analysis." />
 
 **MS Computer Science at the University of Southern California** · Los Angeles, CA<br>
-Undergrad at VIT Vellore
+B.Tech in Information Technology, VIT Vellore
 
 I build machine-learning systems and the infrastructure that makes their results trustworthy: LLM agents with code-enforced guardrails, GPU simulation campaigns on HPC clusters, and data analysis that ends in a clear answer.
 
@@ -31,7 +31,7 @@ A 3D rhythm-based bullet hell shooter built in Unity with a team for USC's CSCI 
 
 `Unity` `C#` `Game development`
 
-### [Bechdel Test in Indian Cinema](https://github.com/LakshiVS/Bechdel-Test---Indian-cinema-)
+### [Bechdel Test in Indian Cinema](https://github.com/LakshiVS/bechdel-test-indian-cinema)
 Scraped and analyzed Bechdel Test results for Indian films to track how women's representation has changed by decade and genre.
 
 Fewer than 10% of films from 1971 to 2000 pass, rising to about 41% for 2011–2020, with little difference between Hindi, Tamil and Telugu cinema.
@@ -43,7 +43,7 @@ A Streamlit chat app with text and voice input that pairs Gemini responses with 
 
 `Python` `Streamlit` `Gemini` `Transformers`
 
-### [COVID-19 Detection from Chest X-Rays](https://github.com/LakshiVS/Detecting-COVID-19-From-Chest-X-Rays-Using-Deep-Learning-Techniques)
+### [COVID-19 Detection from Chest X-Rays](https://github.com/LakshiVS/covid-xray-detection)
 Two chest X-ray classifiers and a Flask web app where a user uploads an image and gets a prediction. A VGG16 transfer-learning model reaches 98.3% validation accuracy on COVID vs. normal, and a four-class CNN reaches 82% on a 21,000-image public dataset.
 
 `Python` `TensorFlow/Keras` `Flask`
@@ -67,9 +67,6 @@ Two chest X-ray classifiers and a Flask web app where a user uploads an image an
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LakshiVS&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LakshiVS&theme=github" alt="GitHub stats: commits, pull requests, issues and contributions" height="170"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LakshiVS&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LakshiVS&theme=github" alt="Languages by share of commits" height="170"></picture>
-</p>
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=LakshiVS&theme=github-dark-blue&hide_border=true"><img src="https://streak-stats.demolab.com?user=LakshiVS&theme=default&hide_border=true" alt="Contribution streak: total contributions, current streak and longest streak" height="170"></picture>
 </p>
 
 ## Contact
