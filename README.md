@@ -1,75 +1,46 @@
-# Hi, I'm Lakshi
+<img src="assets/header.svg" width="100%" alt="Lakshi VS. MS Computer Science at USC, Los Angeles. LLM agents, machine learning, data analysis, AI apps.">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=2F81F7&width=640&height=32&lines=MS+Computer+Science+%40+USC;LLM+agents+with+code-enforced+guardrails;Data+analysis+that+ends+in+a+clear+answer" alt="MS Computer Science at USC. LLM agents and data analysis." />
+I build AI systems around questions I can't leave alone, then check whether the answers hold up. I'm doing my **MS in Computer Science at USC** in Los Angeles, after a B.Tech in Information Technology at VIT Vellore.
 
-**MS Computer Science at the University of Southern California** · Los Angeles, CA<br>
-B.Tech in Information Technology, VIT Vellore
+[LinkedIn](https://www.linkedin.com/in/lakshi-vs-4a1386304/) · [lakshivs07@gmail.com](mailto:lakshivs07@gmail.com)
 
-I build machine-learning systems and make their results trustworthy: LLM agents with code-enforced guardrails, and data analysis that ends in a clear answer.
+## Three questions
 
-## Featured work
+### Can we live without forever chemicals?
+**[ForeverFree](https://github.com/LakshiVS/foreverfree)** · [live site](https://lakshivs.github.io/foreverfree/)
 
-### [ForeverFree](https://github.com/LakshiVS/foreverfree) · [live site](https://lakshivs.github.io/foreverfree/)
-Can a fluorine-free coating repel water as well as a PFAS "forever chemical"? A team of five LLM agents planned, ran and reviewed 207 all-atom molecular dynamics simulations across 22 coatings on the USC CARC GPU cluster.
+<img src="assets/foreverfree.svg" width="100%" alt="Two water drops land on two coatings. The drop on the best fluorine-free coating sits 2.6 degrees behind the drop on the PFAS coating.">
 
-- Screening ran 18× faster than a single GPU by launching Slurm job arrays, one simulation per GPU.
-- The reviewer agents caught 24 of 24 planted faults with no good runs rejected.
-- Every test and threshold was fixed in a pre-registered protocol before the data existed, and the negative result is reported as it came out.
+I ran 207 molecular simulations of water-repellent coatings. No fluorine-free coating matched the PFAS one, though the best came within about 3°. I also built five LLM agents to do the research: in a live round they proposed, ran and reviewed 15 of the simulations, and in testing they caught all 24 planted faults.
 
-`Python` `LAMMPS` `Slurm` `LLM agents` `three.js`
+<sub>Python · Claude agents · LAMMPS · three.js</sub>
 
-### [Shotclock](https://github.com/KrishnaPatel1985/shotclock) · [live demo](https://shotclock-adu.vercel.app)
-Built at the Claude Impact Lab: UCI × SoCal Affordable Housing hackathon (November 2026) with Krishna Patel. Shotclock checks a backyard-home (ADU) application before it goes to an Orange County city, then checks the city's correction letter against California state law and counts the legal 60-day approval deadline.
+### Is the city following its own deadline?
+**[Shotclock](https://github.com/KrishnaPatel1985/shotclock)** · [live demo](https://shotclock-adu.vercel.app)
 
-- Each flag comes with an exact quote and a link to the official source, so a person can verify it.
-- Accuracy is tested against the state housing department's 10 published findings on a real city ordinance.
+<img src="assets/shotclock.svg" width="100%" alt="A calendar fills one day at a time up to the 60-day limit. Day 60 turns red.">
 
-`Python` `TypeScript` `Claude API` `Streamlit` `Vercel`
+California gives cities 60 days to decide on a backyard-home application. Shotclock checks the application before it goes in, checks the city's reply against state law, and counts the days. Every flag quotes its source. Built with Krishna Patel at the Claude Impact Lab hackathon, November 2026.
 
-### [Bullet Beats](https://github.com/CSCI-526/Team30-Bullet-Beats)
-A 3D rhythm-based bullet hell shooter built in Unity with a team for USC's CSCI 526. I'm the lead contributor by commits.
+<sub>Python · TypeScript · Claude API · Streamlit</sub>
 
-`Unity` `C#` `Game development`
+### Do the women in this film ever talk to each other?
+**[Bechdel Test in Indian Cinema](https://github.com/LakshiVS/bechdel-test-indian-cinema)**
 
-### [Bechdel Test in Indian Cinema](https://github.com/LakshiVS/bechdel-test-indian-cinema)
-Scraped and analyzed Bechdel Test results for Indian films to track how women's representation has changed by decade and genre.
+<img src="assets/bechdel.svg" width="100%" alt="Share of films that pass the Bechdel Test by decade: 7% in 1971 to 1980, 9% in 1981 to 1990, 7% in 1991 to 2000, 35% in 2001 to 2010, 41% in 2011 to 2020.">
 
-Fewer than 10% of films from 1971 to 2000 pass, rising to about 41% for 2011–2020, with little difference between Hindi, Tamil and Telugu cinema.
+I love movies, so I checked about 5,900 Hindi, Tamil and Telugu films. Fewer than 10% of those from 1971 to 2000 pass the Bechdel Test, rising to about 41% for 2011 to 2020. Films with no recorded result count as not passing.
 
-`Python` `Pandas` `Seaborn` `Web scraping`
+<sub>Python · Pandas · Seaborn · web scraping</sub>
 
-### [Mental Health Chatbot](https://github.com/LakshiVS/Mental-Health-Chatbot)
-A Streamlit chat app with text and voice input that pairs Gemini responses with transformer-based emotion detection and spoken replies.
+## Also built
 
-`Python` `Streamlit` `Gemini` `Transformers`
+- **[Bullet Beats](https://github.com/CSCI-526/Team30-Bullet-Beats)**: a 3D bullet hell shooter played to the rhythm of the music, made in Unity with a team at USC.
+- **[Mental Health Chatbot](https://github.com/LakshiVS/Mental-Health-Chatbot)**: a text and voice chat app that picks up on emotion before it replies.
+- **[COVID-19 X-ray Detection](https://github.com/LakshiVS/covid-xray-detection)**: two image classifiers and a Flask upload app, built with Karthik R.
 
-### [COVID-19 Detection from Chest X-Rays](https://github.com/LakshiVS/covid-xray-detection)
-Two chest X-ray classifiers and a Flask web app where a user uploads an image and gets a prediction. A VGG16 transfer-learning model reaches 98.3% validation accuracy on COVID vs. normal, and a four-class CNN reaches 82% on a 21,000-image public dataset.
+## What I work with
 
-`Python` `TensorFlow/Keras` `Flask`
-
-## Skills
-
-**Languages**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white&style=flat-square) ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white&style=flat-square)
-
-**ML and data**<br>
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white&style=flat-square) ![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white&style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white&style=flat-square) ![Hugging Face Transformers](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black&style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white&style=flat-square)
-
-**Systems**<br>
-![Slurm and HPC clusters](https://img.shields.io/badge/Slurm%20%2F%20HPC-2E7D32?style=flat-square) ![LAMMPS](https://img.shields.io/badge/LAMMPS-4B5563?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat-square) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white&style=flat-square)
-
-**Apps and tools**<br>
-![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white&style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat-square) ![Unity](https://img.shields.io/badge/Unity-222C37?logo=unity&logoColor=white&style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black&style=flat-square)
-
-## GitHub activity
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LakshiVS&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LakshiVS&theme=github" alt="GitHub stats: commits, pull requests, issues and contributions" height="170"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LakshiVS&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LakshiVS&theme=github" alt="Languages by share of commits" height="170"></picture>
-</p>
-
-## Contact
-
-- [LinkedIn](https://www.linkedin.com/in/lakshi-vs-4a1386304/)
-- Email: [lakshivs07@gmail.com](mailto:lakshivs07@gmail.com)
+- **Languages:** Python, Java, C#
+- **AI and data:** LLM agents, Claude API, TensorFlow, Keras, scikit-learn, Hugging Face, Pandas
+- **Apps and tools:** Flask, Streamlit, Unity, Power BI, Git, pytest
