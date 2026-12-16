@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Lakshi VS. MS Computer Science at USC, Los Angeles. LLM agents, machine learning, data analysis, AI apps.">
+<img src="assets/header.svg" width="100%" alt="Lakshi VS. MS Computer Science at USC, Los Angeles. LLM agents, machine learning, data analysis, AI apps. A pixel character with a laptop walks along a GitHub contribution grid, lighting tiles that spell Hello World.">
 
 I build AI systems around questions I can't leave alone, then check whether the answers hold up. I'm doing my **MS in Computer Science at USC** in Los Angeles, after a B.Tech in Information Technology at VIT Vellore.
 
